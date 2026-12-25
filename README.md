@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello world, I'm FierceCanyon99 💻
 
-<!--
-**FierceCanyon99/FierceCanyon99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Learning something new every day
 
-Here are some ideas to get you started:
+Hi there! Machine learning engineer — dogs ☕ 🍕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Quick intro:** iOS developer · TypeScript, React & Node.js.
+
+**Right now:** Learning Julia and JavaScript; Exploring databases.
+
+**Spoken languages:** Native Spanish, conversational Norwegian
+
+Thanks for reading — feel free to look around.
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
